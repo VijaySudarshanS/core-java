@@ -25,7 +25,8 @@ if(marks>=75) {
 		System.out.println("mediocre");
 	}
 		else if(marks<=35) {
-			System.out.println("fail");
+			System.out.println("fail"+"hello ");
+			
 		}
 		
 		
